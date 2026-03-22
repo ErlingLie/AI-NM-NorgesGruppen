@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# Local env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Data
+data_raw/
+ref_raw/
+work/
+work_victory/
+outputs/
+predictions/
+submissions/
+tmp/
+cache/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.npy
+*.npz
+
+# If you want to keep a small reference bank or sample weights, comment out the lines above
+# and ignore specific large files instead.
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.gz
+
+# OS / misc
+Thumbs.db
+
+# Mac/Linux hidden files
+._*
